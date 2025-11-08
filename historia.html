@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naturalia - Skincare Orgánico</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ebebe9;
+      color: #d9d4d4;
+    }
+
+    header {
+      background-color: #c1b8b8;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header img {
+      height: 60px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #3b3b3b;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #00804b;
+    }
+
+    .hero {
+      
+      text-align: center;
+      background-image: url('c:\Users\nazar\OneDrive\Escritorio\WhatsApp Image 2025-11-07 at 7.15.44 PM.jpeg');
+      background-size: cover;
+      background-position: center;
+      color: rgb(18, 102, 39);
+      padding: 120px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      max-width: 600px;
+      margin: 0 auto;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+    }
+
+    .products {
+      padding: 60px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .product-card h3 {
+      margin: 15px 0 5px;
+      color: #222;
+    }
+
+    .product-card p {
+      color: #555;
+      margin: 5px 0 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #007a4d;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #00a86b;
+    }
+
+    .about {
+      padding: 60px 40px;
+      background-color: #eaf4ec;
+      text-align: center;
+    }
+
+    .about h2 {
+      color: #007a4d;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    footer a {
+      color: #00c58e;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="c:\Users\nazar\OneDrive\Escritorio\WhatsApp Image 2025-11-07 at 7.15.44 PM.jpeg" 
+    alt="Naturalia Logo">
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h1>Naturalia</h1>
+    <h2>Donde la pureza toca tu piel</h2>
+    <p>Descubre el poder de la naturaleza con nuestra línea de skincare orgánico, creada para cuidar tu piel y el planeta.</p>
+  </section>
+
+  <section class="products" id="productos">
+    <div class="product-card">
+      <img src="c:\Users\nazar\OneDrive\Escritorio\WhatsApp Image 2025-11-07 at 7.59.36 PM.jpeg" 
+      alt="Serum Facial">
+      <h3>Sérum Facial Antioxidante</h3>
+      <p>Luz natural y frescura para tu piel.</p>
+      <a href="#" class="btn">Agregar al carrito</a>
+    </div>
+
+    <div class="product-card">
+      <img src="c:\Users\nazar\Downloads\crema.jpg" 
+      alt="Crema Hidratante">
+      <h3>Crema Hidratante de Aloe</h3>
+      <p>Hidratación profunda y sensación suave.</p>
+      <a href="#" class="btn">Agregar al carrito</a>
+    </div>
+
+    <div class="product-card">
+      <img src="c:\Users\nazar\Downloads\cafe.jpg" alt="Exfoliante">
+      <h3>Exfoliante de Café</h3>
+      <p>Elimina impurezas con ingredientes naturales.</p>
+      <a href="#" class="btn">Agregar al carrito</a>
+    </div>
+
+    <div class="product-card">
+      <img src="c:\Users\nazar\Downloads\rosas.jpg"
+       alt="Tónico de Rosas">
+      <h3>Tónico de Rosas</h3>
+      <p>Refresca, calma y tonifica tu piel.</p>
+      <a href="#" class="btn">Agregar al carrito</a>
+    </div>
+
+    <div class="product-card">
+      <img src="c:\Users\nazar\Downloads\unnamed.jpg" 
+      alt="Mascarilla de Arcilla">
+      <h3>Mascarilla de Arcilla Verde</h3>
+      <p>Purifica y revitaliza naturalmente.</p>
+      <a href="#" class="btn">Agregar al carrito</a>
+    </div>
+
+    <div class="product-card">
+      <img src="c:\Users\nazar\Downloads\unnamed (1).jpg" 
+      alt="Aceite Esencial">
+      <h3>Aceite Esencial de Lavanda</h3>
+      <p>Relaja y equilibra tu piel y sentidos.</p>
+      <a href="#" class="btn">Agregar al carrito</a>
+    </div>
+  </section>
+
+  <section class="about" id="nosotros">
+    
+   
+   
+  <h2>Sobre Nosotros</h2>
+  <p>Creemos que la belleza comienza con la pureza.  
+  Cada producto está elaborado con ingredientes 100% orgánicos, libres de químicos agresivos y respetuosos con el medio ambiente.</p>
+</section>
+
+<style>
+  .about {
+    padding: 60px 40px;
+    background-color: #eaf4ec;
+    text-align: center;
+  }
+
+  .about h2 {
+    color: #007a4d;
+    margin-bottom: 15px;
+  }
+
+  .about p {
+    color: #000; /* texto negro */
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+</style>
+</section>
+
+
+  <footer id="contacto">
+    <p>© 2025 Naturalia | Todos los derechos reservados</p>
+    <p>Contáctanos en <a href="mailto:contacto@naturalia.com">contacto@naturalia.com</a></p>
+  </footer>
+
+</body>
+</html>
